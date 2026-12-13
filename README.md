@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
-[![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/samidyt/u-ikancesi-one-image-the-cat-is-innocent-12088b7c-makefun/rank.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
-[![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/samidyt/u-ikancesi-one-image-the-cat-is-innocent-12088b7c-makefun/reward.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![make.fun](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c.svg)](https://make.fun/c/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/samidyt/u-ikancesi-one-image-the-cat-is-innocent-12088b7c-makefun/rank.svg)](https://make.fun/c/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/samidyt/u-ikancesi-one-image-the-cat-is-innocent-12088b7c-makefun/reward.svg)](https://make.fun/c/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
 
 # One Image: The Cat Is Innocent
 
